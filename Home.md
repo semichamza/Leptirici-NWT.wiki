@@ -4,8 +4,8 @@
 ## Specifikacija aplikacije po modulima
 
 1. Sistemski modul
-- tipovi korisnika: gost, prijavljeni korisnik
-- prijavljeni korisnik može imati privilegije: administrator, standardni korisnik
+tipovi korisnika: gost, prijavljeni korisnik
+prijavljeni korisnik može imati privilegije: administrator, standardni korisnik
 2. Registracija korisnika i prijava na aplikaciju
 - nudi se opcija gostu da se registrira gdje se otvara prozor za registraciju gdje on unosi potrebne podatke i pravi nalog
 - ukoliko korisnik ima već kreiran nalog onda je dovoljno uraditi prijavu
