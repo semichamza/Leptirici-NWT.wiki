@@ -30,7 +30,7 @@
 * ukoliko je task uspješno završen on se označava kao gotov
 
 ### Modul za komentare na taskovima
-* na svakom tasku će biti omogućeni komentari gdje će korisnici moći brzo i lahko da razmjenjuju svoja mišljenja vezana za task (doduše mogu vezano i za žene, nema restrikcija :smile: )
+* na svakom tasku će biti omogućeni komentari gdje će korisnici moći brzo i lahko da razmjenjuju svoja mišljenja vezana za task (doduše mogu vezano i za žene, nema restrikcija :smile: (ulizivanje) )
 
 ### ERD
 ![ERD](http://pokit.org/get/img/3d2861fa554aaee51d84fd6ef948b32b.jpg)
