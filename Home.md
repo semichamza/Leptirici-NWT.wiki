@@ -20,14 +20,14 @@
 ### Upravljanje projektima
 * nakon što korisnik kreira projekat, on je automatski i njegov vlasnik i ima pristup kontrolisanju i upravljanju istim, kao npr. dodavanje korisnika koji su dio tog projekta i neke druge osobine važne za upravljanje i definiciju projekta
 * na uvid će biti dat i pregled dosad urađenog na projektu i aktivnih stvari u njemu
+* računat će se i koliko projekta je urađeno i koliko ima za uraditi 
 
 ### Upravljanje taskovima
 * kada je kreiran projekat, onda je moguće i ubacivati taskove (zadatke) u njega što će biti omogućeno
 * taskovi se dodjeljuju korisnicima koji su dio projekta sa određenom estimacijom i nivoom važnosti
 * task u zavisnosti od toga dokle je sa završetkom može biti u stanju "aktivno", "u progresu", "na čekanju"
+* moguće je logovati (zapisati) rad na tasku uz komentar šta je i kako urađeno, te koliko vremena je provedeno radeći ga (gdje dobijamo procenat u zavisnosti od estimacije)
 * ukoliko je task uspješno završen on se označava kao gotov
 
 ### Modul za komentare na taskovima
 * na svakom tasku će biti omogućeni komentari gdje će korisnici moći brzo i lahko da razmjenjuju svoja mišljenja vezana za task (doduše mogu vezano i za žene, nema restrikcija :smile: )
-
-### Projektna dokumentacija
