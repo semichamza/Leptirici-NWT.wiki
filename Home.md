@@ -31,3 +31,6 @@
 
 ### Modul za komentare na taskovima
 * na svakom tasku će biti omogućeni komentari gdje će korisnici moći brzo i lahko da razmjenjuju svoja mišljenja vezana za task (doduše mogu vezano i za žene, nema restrikcija :smile: )
+
+### ERD
+![](https://lh3.googleusercontent.com/zOaqUUxSC6Q7hhnZ0BQpLMUgjy9gHUM33I_MEyEDFVRat-DGuSPr14qIaFwsuvwq1Jyav7CTrL5cJ6M=w1342-h543)
