@@ -30,5 +30,6 @@
 * path "/users/[username]"
 * method GET
 * returns JSON
+
 ## 2. Project_Controller
 ## 3. Task_Controller
