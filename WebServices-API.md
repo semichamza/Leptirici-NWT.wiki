@@ -39,4 +39,35 @@
 * method GET
 * returns JSON
 
+### 2.2 Get project by ID
+* get project
+* parameter id
+* path "/projects/[id]"
+* method GET
+* returns JSON
+
+### 2.3 Create project
+* create new project
+* path "/projects"
+* method POST
+* returns JSON
+
+### 2.4 Update project
+* edit project
+* path "/projects"
+* method PUT
+* returns JSON
+
+### 2.5 Delete project
+* delete project
+* path "/projects/[id]"
+* method DELETE
+* returns JSON
+
+### 2.6 Search projects
+* search project by name
+* path "/projects/search/[text]"
+* parameter "text"
+* method GET 
+* returns JSON
 ## 3. Task_Controller
