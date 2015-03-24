@@ -1,4 +1,4 @@
-**** ## 1. User
+## 1. User
 ### 1.1 Get all users
 * get all users
 * path "/users"
