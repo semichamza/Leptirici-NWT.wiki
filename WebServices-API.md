@@ -32,4 +32,11 @@
 * returns JSON
 
 ## 2. Project_Controller
+
+###   2.1 Get all projects
+* get projects 
+* path "/projects"
+* method GET
+* returns JSON
+
 ## 3. Task_Controller
