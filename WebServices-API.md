@@ -34,7 +34,7 @@
 ### 1.6 Delete user
 * delete user
 * parameter "id"
-* path "/users"
+* path "/users/[id]"
 * method DELETE
 
 ### 1.7 Search users
@@ -65,45 +65,45 @@
 * method GET
 * _NOT IMPLEMENTED_
 
+
 ## 2. Project
 
 ###   2.1 Get all projects
-* get projects 
+* get all projects 
 * path "/projects"
 * method GET
-* returns JSON
+* returns JSON/XML
 
 ### 2.2 Get project by ID
 * get project
 * parameter id
 * path "/projects/[id]"
 * method GET
-* returns JSON
+* returns JSON/XML
 
 ### 2.3 Create project
 * create new project
 * path "/projects"
 * method POST
-* returns JSON
+* returns Project URI
 
 ### 2.4 Update project
 * edit project
 * path "/projects"
 * method PUT
-* returns JSON
+* returns JSON/XML
 
 ### 2.5 Delete project
 * delete project
 * path "/projects/[id]"
 * method DELETE
-* returns JSON
 
 ### 2.6 Search projects
 * search project
 * path "/projects/search/[text]"
 * parameter "text"
 * method GET 
-* returns JSON
+* returns JSON/XML
 
 # 3. Task
 
