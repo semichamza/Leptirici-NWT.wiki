@@ -3,33 +3,67 @@
 * get all users
 * path "/users"
 * method GET
-* returns JSON
+* returns JSON/XML
 
-### 1.2 Create user
-* create new user
-* path "/users"
-* method POST
-* returns JSON
-
-### 1.3 Upadate user
-* upadate user
-* path "/users"
-* method PUT
-* returns JSON
-
-### 1.4 Delete user
-* delete user
+### 1.2 Get user by id
+* get user
 * parameter "id"
-* path "/users"
-* method DELETE
-* returns JSON
+* path "/users/[id]"
+* method GET
+* returns JSON/XML
 
-### 1.5 Get user by usernale
+### 1.3 Get user by username
 * get user
 * parameter "username"
 * path "/users/[username]"
 * method GET
-* returns JSON
+* returns JSON/XML
+
+### 1.4 Create user
+* create new user
+* path "/users"
+* method POST
+* returns User URI
+
+### 1.5 Update user
+* update user
+* path "/users"
+* method PUT
+* returns JSON/XML
+
+### 1.6 Delete user
+* delete user
+* parameter "id"
+* path "/users"
+* method DELETE
+
+### 1.7 Search users
+* search user
+* parameter "text"
+* path "/users/search/[text]"
+* method GET
+* _NOT IMPLEMENTED_
+
+### 1.8 Get all user's projects
+* get all user's projects
+* parameters "userId", "projectId"
+* path "/users/[userId]/projects/[projectId]"
+* method GET
+* _NOT IMPLEMENTED_
+
+### 1.9 Get all user's tasks
+* get all user's tasks
+* parameters "userId", "taskId"
+* path "/users/[userId]/tasks/[taskId]"
+* method GET
+* _NOT IMPLEMENTED_
+
+### 1.10 Get all user's comments
+* get all user's comments
+* parameters "userId", "commentId"
+* path "/users/[userId]/comments/[commentId]"
+* method GET
+* _NOT IMPLEMENTED_
 
 ## 2. Project
 
